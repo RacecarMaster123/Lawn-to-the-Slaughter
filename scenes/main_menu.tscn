@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://dkkiy741nix4m"]
+
+[ext_resource type="Texture2D" uid="uid://dlx5upfsqrtwy" path="res://assets/lawnpic.png" id="1_3er1b"]
+[ext_resource type="Script" uid="uid://b6dx85is3k80d" path="res://scripts/main_menu.gd" id="1_ekxnf"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dgbus"]
+modulate_color = Color(0.45995867, 0.45995867, 0.4599586, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_06t4h"]
+bg_color = Color(0.40392157, 0.79607844, 0.22352941, 1)
+border_color = Color(0.6847319, 0.68473196, 0.6847316, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+corner_detail = 20
+shadow_color = Color(0.09803922, 0.09803922, 0.09803922, 0.7058824)
+shadow_size = 9
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dgbus"]
+bg_color = Color(0.3254902, 0.57254905, 0.15294118, 1)
+border_color = Color(0.6847319, 0.68473196, 0.6847316, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+corner_detail = 20
+shadow_color = Color(0.09803922, 0.09803922, 0.09803922, 0.7058824)
+shadow_size = 9
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jix8l"]
+
+[node name="Main menu" type="Control" unique_id=1238171434]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ekxnf")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1796757689]
+position = Vector2(576.49994, 322)
+scale = Vector2(1.826984, 1.288)
+texture = ExtResource("1_3er1b")
+
+[node name="Panel" type="Panel" parent="." unique_id=1350692876]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_dgbus")
+
+[node name="Start" type="Button" parent="." unique_id=1577825535]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 241.0
+offset_right = 396.67072
+offset_bottom = 324.0
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.17691341, 0.17280674, 0.15290448, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_normal_color = Color(0.21518216, 0.21518219, 0.21518219, 1)
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxFlat_06t4h")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dgbus")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dgbus")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jix8l")
+text = "Start Game"
+
+[node name="Options" type="Button" parent="." unique_id=1889721901]
+layout_mode = 0
+offset_left = 761.0
+offset_top = 244.0
+offset_right = 1135.6707
+offset_bottom = 327.0
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.11170366, 0.108724855, 0.09429393, 1)
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxFlat_06t4h")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dgbus")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dgbus")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jix8l")
+text = "Skins"
+
+[node name="Quit" type="Button" parent="." unique_id=507516141]
+layout_mode = 0
+offset_left = 397.0
+offset_top = 537.0
+offset_right = 771.67065
+offset_bottom = 620.0
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.07393133, 0.07161928, 0.060419925, 1)
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxFlat_06t4h")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dgbus")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dgbus")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jix8l")
+text = "Exit"

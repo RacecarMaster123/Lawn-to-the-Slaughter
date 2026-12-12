@@ -1,0 +1,23 @@
+~ start
+Main Character: So this is it?
+do fade_out()
+Bob: Yep, the worlds first biofuel powered lawn mower.
+Main Character:  She's a beaut, Bob.
+Bob: And hopefuly she'll help keep this golf course open.
+Main Character: Mind if i take her out for a spin?
+Bob: I mean, the grass just got cut this morning.
+Bob: But sure, go ahead, she runs out of fuel real fast though.
+Main Character: Thanks.
+Bob: Wait, in the instuctions they said to pull the cranck 10 times
+Bob: And they said "Make sure you DO NOT crank it 11 times."
+Bob: Something about "turning on automaticly seeking fuel" and that its "highly experimental"
+Main Character: Whatever, see you tomorrow Bob.
+Bob: see ya, just be careful.
+do walk_off()
+Main Character: Now, lets get you up and running
+do countdown_to_10()
+Main Character: [[Eh, whats the worst that could happen?|One more couldn't hurt.|As if I would ever listen to Bob.]]
+do number11()
+do kill_MC()
+do change_scenes()
+=> END

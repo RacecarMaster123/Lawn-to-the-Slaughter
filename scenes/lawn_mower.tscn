@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://b00bnb4coesfl"]
+
+[ext_resource type="Script" uid="uid://cwcprmtyvravb" path="res://scripts/lawn_mower.gd" id="1_5qd7i"]
+[ext_resource type="Texture2D" uid="uid://be1vayrf41cc1" path="res://Sprite-0002.png" id="2_5qd7i"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fweb7"]
+radius = 14.0
+height = 48.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dgbus"]
+radius = 2.0
+height = 26.0
+
+[node name="Lawn Mower" type="Area2D" unique_id=1567719543 groups=["mower"]]
+collision_mask = 0
+script = ExtResource("1_5qd7i")
+max_speed = 600.0
+
+[node name="blood" type="CPUParticles2D" parent="." unique_id=1290062608]
+emitting = false
+amount = 32
+one_shot = true
+speed_scale = 1.2
+explosiveness = 0.3
+randomness = 1.0
+direction = Vector2(-1, 0)
+spread = 30.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 61.8
+initial_velocity_max = 162.92
+angle_min = -453.0
+angle_max = 622.9
+scale_amount_min = 2.0
+scale_amount_max = 6.0
+color = Color(0.7148389, 0.20786104, 0.173055, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=378447509]
+position = Vector2(-16, 4.2632564e-14)
+rotation = -3.1415925
+scale = Vector2(1.4218519, 1.4218518)
+texture = ExtResource("2_5qd7i")
+region_enabled = true
+region_rect = Rect2(3, 132, 60, 24)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1023184432]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_fweb7")
+
+[node name="Hit Box" type="Area2D" parent="." unique_id=245868301]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Hit Box" unique_id=1880449321]
+position = Vector2(22, 0)
+shape = SubResource("CapsuleShape2D_dgbus")
+
+[connection signal="body_entered" from="Hit Box" to="." method="_on_hit_box_body_entered"]

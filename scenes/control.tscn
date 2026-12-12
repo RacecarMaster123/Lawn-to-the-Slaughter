@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://c6g2gwoxcp35k"]
+
+[ext_resource type="Script" uid="uid://bxrj53frmyywu" path="res://control.gd" id="1_r67kn"]
+[ext_resource type="Texture2D" uid="uid://gwajdo3coyxq" path="res://lawn sprites.png" id="2_brbbq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t62he"]
+bg_color = Color(0.34901962, 0.3372549, 0.32156864, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dgbus"]
+bg_color = Color(0.6745098, 0.19607843, 0.19607843, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_r67kn"]
+bg_color = Color(0.40392157, 0.79607844, 0.22352941, 1)
+border_color = Color(0.6847319, 0.68473196, 0.6847316, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+corner_detail = 20
+shadow_color = Color(0.09803922, 0.09803922, 0.09803922, 0.7058824)
+shadow_size = 9
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_brbbq"]
+bg_color = Color(0.3254902, 0.57254905, 0.15294118, 1)
+border_color = Color(0.6847319, 0.68473196, 0.6847316, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+corner_detail = 20
+shadow_color = Color(0.09803922, 0.09803922, 0.09803922, 0.7058824)
+shadow_size = 9
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8n18e"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_thrcb"]
+bg_color = Color(0.6745098, 0.19607843, 0.19607843, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+corner_detail = 20
+shadow_color = Color(0.07444572, 0.07444573, 0.07444573, 0.6)
+shadow_size = 9
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8n18e"]
+bg_color = Color(0.50272644, 0.05787421, 0.0045274673, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 9
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tjwpk"]
+bg_color = Color(0.50272644, 0.05787421, 0.0045274673, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 9
+
+[node name="Control" type="Control" unique_id=722607761]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r67kn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1980762676]
+position = Vector2(209, 73)
+texture = ExtResource("2_brbbq")
+region_enabled = true
+region_rect = Rect2(290, 270, 333, 105)
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1033742774]
+layout_mode = 0
+offset_left = 52.0
+offset_top = 52.0
+offset_right = 293.0
+offset_bottom = 90.0
+theme_override_styles/background = SubResource("StyleBoxFlat_t62he")
+theme_override_styles/fill = SubResource("StyleBoxFlat_dgbus")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2011780031]
+layout_mode = 0
+offset_left = -68.0
+offset_top = -77.0
+offset_right = 1170.0
+offset_bottom = 710.0
+color = Color(0.1764706, 0.1764706, 0.1764706, 0.6745098)
+
+[node name="Label" type="Label" parent="." unique_id=1745227554]
+layout_mode = 0
+offset_left = 390.0
+offset_top = 126.0
+offset_right = 712.0
+offset_bottom = 298.0
+theme_override_font_sizes/font_size = 64
+text = "Out Of Fuel"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Start" type="Button" parent="." unique_id=2004666755]
+layout_mode = 0
+offset_left = 420.0
+offset_top = 317.0
+offset_right = 677.30396
+offset_bottom = 374.0
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.17691341, 0.17280674, 0.15290448, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_normal_color = Color(0.21518216, 0.21518219, 0.21518219, 1)
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxFlat_r67kn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_brbbq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_brbbq")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_8n18e")
+text = "Main Menu"
+
+[node name="Quit" type="Button" parent="." unique_id=1188899642]
+layout_mode = 0
+offset_left = 420.0
+offset_top = 434.0
+offset_right = 677.30396
+offset_bottom = 491.0
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.17691341, 0.17280674, 0.15290448, 1)
+theme_override_colors/font_focus_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/icon_normal_color = Color(0.21518216, 0.21518219, 0.21518219, 1)
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxFlat_thrcb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_8n18e")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tjwpk")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_8n18e")
+text = "Quit"
+
+[node name="kills amount" type="Label" parent="." unique_id=1194111361]
+layout_mode = 0
+offset_left = 931.0
+offset_top = 33.0
+offset_right = 1094.0
+offset_bottom = 118.0
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=72343655]
+layout_mode = 0
+offset_left = 867.0
+offset_top = 32.0
+offset_right = 1030.0
+offset_bottom = 117.0
+theme_override_font_sizes/font_size = 30
+text = "Kills:"
+horizontal_alignment = 1
+vertical_alignment = 1

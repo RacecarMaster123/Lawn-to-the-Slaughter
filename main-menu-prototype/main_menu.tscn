@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://dkkiy741nix4m"]
+
+[ext_resource type="Texture2D" uid="uid://dml0i3l372v3r" path="res://icon.svg" id="1_06t4h"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dgbus"]
+texture = ExtResource("1_06t4h")
+modulate_color = Color(0.45995867, 0.45995867, 0.4599586, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_06t4h"]
+bg_color = Color(0.54178685, 0.5417869, 0.54178685, 1)
+border_color = Color(0.6847319, 0.68473196, 0.6847316, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+corner_detail = 20
+shadow_color = Color(0.09803922, 0.09803922, 0.09803922, 0.7058824)
+shadow_size = 9
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dgbus"]
+bg_color = Color(0.52906674, 0.5290667, 0.5290667, 1)
+border_color = Color(0.6847319, 0.68473196, 0.6847316, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+corner_detail = 20
+shadow_color = Color(0.09803922, 0.09803922, 0.09803922, 0.7058824)
+shadow_size = 9
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jix8l"]
+
+[sub_resource type="FontVariation" id="FontVariation_7vrkn"]
+variation_embolden = 0.67
+
+[node name="Main menu" type="Control" unique_id=1238171434]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=1350692876]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_dgbus")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1695350787]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -269.5
+offset_top = 9.5
+offset_right = 269.5
+offset_bottom = 300.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 22
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1577825535]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.8803437, 0.8749482, 0.8552213, 1)
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxFlat_06t4h")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dgbus")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dgbus")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_jix8l")
+text = "Start Game"
+
+[node name="Button4" type="Button" parent="VBoxContainer" unique_id=1391001495]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.8803437, 0.8749482, 0.8552213, 1)
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxFlat_dgbus")
+text = "Options"
+
+[node name="Button5" type="Button" parent="VBoxContainer" unique_id=1213524449]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.8803437, 0.8749482, 0.8552213, 1)
+theme_override_font_sizes/font_size = 29
+theme_override_styles/normal = SubResource("StyleBoxFlat_dgbus")
+text = "Exit"
+
+[node name="Label" type="Label" parent="." unique_id=300921251]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -204.5
+offset_top = -178.0
+offset_right = 204.5
+offset_bottom = -90.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = SubResource("FontVariation_7vrkn")
+theme_override_font_sizes/font_size = 64
+text = "Main Menu!!!"
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://c2gdbuctdkipw"]
+
+[ext_resource type="Script" uid="uid://bnp08m5ms5fqe" path="res://scripts/golfer.gd" id="1_qy7t4"]
+[ext_resource type="Texture2D" uid="uid://gwajdo3coyxq" path="res://lawn sprites.png" id="2_qy7t4"]
+
+[sub_resource type="Curve" id="Curve_c0oiu"]
+_data = [Vector2(0, 0.28571433), 0.0, 0.0, 0, 0, Vector2(0.757764, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.0625), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dgbus"]
+radius = 232.1745
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dgbus"]
+size = Vector2(55, 37.999996)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qgc3w"]
+atlas = ExtResource("2_qy7t4")
+region = Rect2(315, 200, 63, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7kjpo"]
+atlas = ExtResource("2_qy7t4")
+region = Rect2(378, 200, 63, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cxr87"]
+atlas = ExtResource("2_qy7t4")
+region = Rect2(252, 200, 63, 50)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dgbus"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qgc3w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7kjpo")
+}],
+"loop": 1,
+"name": &"RUN",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cxr87")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="golfer" type="CharacterBody2D" unique_id=1114630137]
+script = ExtResource("1_qy7t4")
+
+[node name="Blood" type="CPUParticles2D" parent="." unique_id=358850536]
+emitting = false
+amount = 48
+one_shot = true
+speed_scale = 1.5
+explosiveness = 0.76
+randomness = 0.06
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 50.0
+initial_velocity_max = 150.0
+angular_velocity_max = 364.04
+scale_amount_min = 2.0
+scale_amount_max = 10.0
+scale_amount_curve = SubResource("Curve_c0oiu")
+color = Color(0.9021463, 0.29937184, 0.2864308, 1)
+
+[node name="sight" type="Area2D" parent="." unique_id=275298353]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="sight" unique_id=1473416681]
+position = Vector2(3, -3)
+shape = SubResource("CircleShape2D_dgbus")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1384341631]
+position = Vector2(0, 3.5000002)
+rotation = -1.5707964
+shape = SubResource("RectangleShape2D_dgbus")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=280123415 groups=["golfer"]]
+position = Vector2(0, -4)
+rotation = 1.5707964
+scale = Vector2(1.1754067, 1.1754067)
+sprite_frames = SubResource("SpriteFrames_dgbus")
+animation = &"RUN"
+autoplay = "default"
+
+[connection signal="area_entered" from="sight" to="." method="_on_sight_area_entered"]
+[connection signal="area_exited" from="sight" to="." method="_on_sight_area_exited"]
