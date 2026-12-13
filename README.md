@@ -5,7 +5,7 @@
 A pixel-art arcade game created by me for The MSG Gambler's Jam (Theme: Cranked to 11)(Secondary Theme: You don't control the player).
 
 ## Play the Game
-itch.io Page: [Insert your itch.io game URL here]
+itch.io Page: (https://racecarmaster.itch.io/lawn-to-the-slaughter)
 
 ## Controls
 * **Move / Steer:** WASD or Arrow Keys
